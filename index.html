@@ -2,13 +2,154 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<meta http-equiv="refresh" content="0; url=beta/">
-<title>dayMoments</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>dayMoments — дневник из коротких видео</title>
+<meta name="description" content="dayMoments для iPhone: ловите моменты по 3 секунды, и приложение соединит их в маленький фильм о дне. Поддержка, частые вопросы, политика конфиденциальности.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="dayMoments — дневник из коротких видео">
+<meta property="og:description" content="Ловите моменты по 3 секунды, и dayMoments соединит их в маленький фильм о дне. Поддержка и частые вопросы.">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E0E0F" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<p><a href="beta/">Бета-тест dayMoments</a></p>
+<main class="page">
+  <header class="hero">
+    <div class="app">
+      <img src="favicon.png" alt="" width="72" height="72">
+      <div>
+        <h1 class="app-name">dayMoments</h1>
+        <div class="app-tag">дневник из коротких видео для iPhone</div>
+      </div>
+    </div>
+    <p class="lead">Утренний кофе, закат на прогулке, ужин с&nbsp;близкими&nbsp;— ловите моменты по&nbsp;<em>3&nbsp;секунды</em>, чтобы сохранить частичку дня. dayMoments соединит их в&nbsp;маленький фильм, который приятно пересмотреть вечером, через месяц или даже через&nbsp;год.</p>
+    <p class="privacy-line">Дневник хранится только на телефоне: без аккаунта и&nbsp;без сервера.</p>
+    <p class="need"><b>Сейчас идёт <span class="nobr">бета-тест</span>.</b> Приложение можно попробовать через TestFlight: <a href="beta/">как попасть в&nbsp;тест</a>.</p>
+  </header>
+
+  <section class="section" id="support" aria-labelledby="support-title">
+    <div class="eyebrow">Поддержка</div>
+    <h2 id="support-title">Напишите мне</h2>
+    <p>Вопрос, ошибка или идея&nbsp;— пишите на почту.</p>
+    <div class="contacts">
+      <div class="contact">
+        <span class="contact-kind">Почта</span>
+        <code id="contact-mail">daymoments.app@<wbr>gmail.com</code>
+        <button class="copy" type="button" data-copy="contact-mail" aria-label="Скопировать почту daymoments.app@gmail.com">Скопировать</button>
+      </div>
+    </div>
+    <ul class="list">
+      <li><span><b>Пропал момент, не открылась камера, не сохранилось видео.</b> Пришлите журнал: <span class="path">«Настройки» → «Журнал для разработчика» → «Отправить журнал» → «Почта»</span>. В&nbsp;журнале только технические записи, видео и&nbsp;подписей в&nbsp;нём нет.</span></li>
+      <li><span><b>Неприемлемый момент от другого человека.</b> В&nbsp;просмотре момента откройте «Ещё» → «Пожаловаться» или «Заблокировать автора». Подробнее&nbsp;— в&nbsp;<a href="rules/">правилах обмена</a>.</span></li>
+    </ul>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="eyebrow">Вопросы</div>
+    <h2 id="faq-title">Частые вопросы</h2>
+    <div class="faq">
+      <details>
+        <summary>Почему ровно 3 секунды? Можно длиннее?</summary>
+        <p>Так задумано: трёх секунд хватает, чтобы вспомнить момент, а&nbsp;весь день из таких кусочков смотрится за минуту. Если хочется снять дольше, держите кнопку записи: моменты пойдут подряд, без пауз, по 3 секунды каждый.</p>
+      </details>
+      <details>
+        <summary>Момент не получился. Как его отменить?</summary>
+        <p>Пока идёт съёмка момента, коротко нажмите кнопку записи ещё раз, и&nbsp;он не сохранится. Уже снятый момент можно удалить долгим нажатием на квадрат в&nbsp;камере или на строку в&nbsp;списке.</p>
+      </details>
+      <details>
+        <summary>Что будет, если свернуть приложение во время записи?</summary>
+        <p>Момент не сохранится: в&nbsp;фоне iOS не даёт приложениям камеру и&nbsp;микрофон, а&nbsp;момент бывает только целым, ровно 3 секунды.</p>
+      </details>
+      <details>
+        <summary>Почему у&nbsp;момента звук есть, а&nbsp;в&nbsp;видео дня его нет?</summary>
+        <p>Звук записывается у&nbsp;каждого момента, и&nbsp;при просмотре одного момента он слышен всегда. В&nbsp;видео дня звук моментов по умолчанию выключен, чтобы день не превращался в&nbsp;шум. Чтобы звук нужного момента был слышен в&nbsp;видео дня, отметьте его кнопкой с&nbsp;динамиком под видео. Музыка под таким моментом станет тише.</p>
+      </details>
+      <details>
+        <summary>Почему ночной момент попал во вчерашний день?</summary>
+        <p>День в&nbsp;dayMoments начинается не в&nbsp;полночь, а&nbsp;в&nbsp;04:00, чтобы поздний вечер оставался в&nbsp;своём дне. Час можно поменять: «Настройки» → «Новый день». Отдельный момент можно перенести в&nbsp;соседний день долгим нажатием на него в&nbsp;списке.</p>
+      </details>
+      <details>
+        <summary>Откуда музыка? Можно поставить свою?</summary>
+        <p>В&nbsp;приложении 19 композиций, и&nbsp;каждая собирается под ваш день: по длине и&nbsp;тише под моментами со звуком. По умолчанию день идёт без музыки: композицию выбирают кнопкой с&nbsp;нотой в&nbsp;просмотре дня или подборки, для каждого отдельно.</p>
+        <p>Свою музыку добавить нельзя, и&nbsp;так задумано. Видео с&nbsp;чужими треками соцсети часто заглушают или удаляют <span class="nobr">из-за</span> авторских прав. Композиции dayMoments созданы для приложения, и&nbsp;видео с&nbsp;ними можно публиковать.</p>
+      </details>
+      <details>
+        <summary>Как добавить виджет?</summary>
+        <p>Долго нажмите на экран «Домой» → «Править» → «Добавить виджет» → dayMoments. Виджет нужен, чтобы быстро снять момент: он сразу открывает камеру.</p>
+      </details>
+      <details>
+        <summary>Сколько места занимают моменты?</summary>
+        <p>Обычно 3–6&nbsp;МБ на момент, в&nbsp;среднем около&nbsp;4. День из 20&nbsp;моментов&nbsp;— примерно 80&nbsp;МБ. Когда на телефоне останется меньше 500&nbsp;МБ, камера предупредит.</p>
+      </details>
+      <details>
+        <summary>Что будет с&nbsp;моментами, если удалить приложение?</summary>
+        <p>Они удалятся вместе с&nbsp;ним: дневник хранится только на телефоне. Дни и&nbsp;подборки, которые вам дороги, сохраняйте в&nbsp;«Фото» кнопкой под видео. При обновлении приложения дневник остаётся на месте.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" id="data" aria-labelledby="data-title">
+    <div class="eyebrow">Ваши данные</div>
+    <h2 id="data-title">Моменты остаются у&nbsp;вас</h2>
+    <p>В&nbsp;приложении нет аккаунтов, аналитики и&nbsp;рекламы, и&nbsp;оно ничего не отправляет на серверы.</p>
+    <div class="links">
+      <a href="privacy/"><span>Политика конфиденциальности<span>Что хранится на телефоне и&nbsp;что уходит при обмене</span></span></a>
+      <a href="rules/"><span>Правила обмена моментами<span>Что нельзя отправлять и&nbsp;как пожаловаться</span></span></a>
+    </div>
+  </section>
+
+  <section class="section lang" id="en" lang="en" aria-labelledby="en-title">
+    <div class="eyebrow">English</div>
+    <h2 id="en-title">Support</h2>
+    <p>dayMoments is a video diary for iPhone: you capture <span class="nobr">3-second</span> moments, and the app joins them into a short film of your day. The diary is stored only on your phone, with no account and no server.</p>
+    <p>Questions and problems: <span class="path">daymoments.app@gmail.com</span>. To report a moment received from another person, open it and choose “Ещё” (More) → “Пожаловаться” (Report), or block its author there.</p>
+    <div class="links">
+      <a href="privacy/#en"><span>Privacy Policy</span></a>
+      <a href="rules/#en"><span>Moment Sharing Rules</span></a>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>dayMoments</span>
+    <nav aria-label="Документы">
+      <a href="privacy/">Политика конфиденциальности</a>
+      <a href="rules/">Правила обмена</a>
+    </nav>
+  </footer>
+</main>
+
+<script>
+document.querySelectorAll("button[data-copy]").forEach(function (btn) {
+  var code = document.getElementById(btn.getAttribute("data-copy"));
+  if (!code) return;
+  function selectText() {
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(code);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    } catch (e) {}
+  }
+  function done(label) {
+    btn.textContent = label;
+    btn.setAttribute("data-done", "");
+    setTimeout(function () { btn.textContent = "Скопировать"; btn.removeAttribute("data-done"); }, 1800);
+  }
+  btn.addEventListener("click", function () {
+    var text = code.textContent.trim();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done("Скопировано"); }, function () { selectText(); done("Выделено"); });
+    } else {
+      selectText();
+      done("Выделено");
+    }
+  });
+});
+</script>
 </body>
 </html>
